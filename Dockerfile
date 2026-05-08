@@ -1,6 +1,5 @@
 # Stage 1: Build
-FROM golang:1.22-alpine AS build-stage
-
+FROM golang:1.24-alpine AS build-stage
 WORKDIR /app
 
 COPY go.mod ./
