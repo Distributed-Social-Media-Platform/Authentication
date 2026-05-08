@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.*
+
+# Go binaries
+auth-service
+*.exe
+*.out
+
+# Go build cache
+/tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.tar
