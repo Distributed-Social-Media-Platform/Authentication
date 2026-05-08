@@ -26,6 +26,7 @@ func main() {
 	// Public routes
 	r.POST("/register", handlers.Register)
 	r.POST("/login", handlers.Login)
+	r.GET("/validate", handlers.Validate)
 
 	r.Run(":8080")
 }
