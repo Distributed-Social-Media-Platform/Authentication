@@ -9,6 +9,15 @@ import (
 	"github.com/golang-jwt/jwt/v5"
 )
 
+// Validate godoc
+// @Summary Validate JWT token
+// @Description Validate a JWT token and return user info — called by other services
+// @Tags auth
+// @Produce json
+// @Param Authorization header string true "Bearer token"
+// @Success 200 {object} ValidateResponse
+// @Failure 401 {object} ErrorResponse
+// @Router /validate [get]
 func Validate(c *gin.Context) {
 	authHeader := c.GetHeader("Authorization")
 	if authHeader == "" {
@@ -16,7 +25,6 @@ func Validate(c *gin.Context) {
 		return
 	}
 
-	// Expect "Bearer <token>"
 	parts := strings.Split(authHeader, " ")
 	if len(parts) != 2 || parts[0] != "Bearer" {
 		c.JSON(http.StatusUnauthorized, gin.H{"error": "invalid authorization format"})
@@ -25,7 +33,6 @@ func Validate(c *gin.Context) {
 
 	tokenString := parts[1]
 
-	// Parse and validate token
 	token, err := jwt.Parse(tokenString, func(token *jwt.Token) (interface{}, error) {
 		if _, ok := token.Method.(*jwt.SigningMethodHMAC); !ok {
 			return nil, jwt.ErrSignatureInvalid

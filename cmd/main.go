@@ -1,3 +1,8 @@
+// @title Auth Service API
+// @version 1.0
+// @description JWT-based authentication microservice
+// @host localhost:8080
+// @BasePath /
 package main
 
 import (
@@ -8,6 +13,10 @@ import (
 	"github.com/mariammahrous23/Microservices-auth/internal/db"
 	"github.com/mariammahrous23/Microservices-auth/internal/handlers"
 	"github.com/mariammahrous23/Microservices-auth/internal/models"
+	swaggerFiles "github.com/swaggo/files"
+	ginSwagger "github.com/swaggo/gin-swagger"
+
+	_ "github.com/mariammahrous23/Microservices-auth/docs"
 )
 
 func main() {
@@ -23,10 +32,12 @@ func main() {
 
 	r := gin.Default()
 
-	// Public routes
 	r.POST("/register", handlers.Register)
 	r.POST("/login", handlers.Login)
 	r.GET("/validate", handlers.Validate)
+
+	// Swagger
+	r.GET("/swagger/*any", ginSwagger.WrapHandler(swaggerFiles.Handler))
 
 	r.Run(":8080")
 }
