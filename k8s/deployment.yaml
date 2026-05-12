@@ -56,7 +56,7 @@ spec:
               value: "8080"
 
         - name: pgbouncer
-          image: bitnami/pgbouncer:latest
+          image: edoburu/pgbouncer:latest
           ports:
             - containerPort: 5432
           env:
