@@ -17,1130 +17,634 @@
 Run       [ 100% ] setup()
 default   [   0% ]
 
-Run       [ 100% ] setup()
-default   [   0% ]
+running (0m01.5s), 0001/1000 VUs, 0 complete and 0 interrupted iterations
+default   [   0% ] 0001/1000 VUs  0m00.2s/3m00.0s
 
-running (0m02.8s), 0001/1000 VUs, 0 complete and 0 interrupted iterations
-default   [   0% ] 0001/1000 VUs  0m00.3s/3m00.0s
+running (0m01.1s), 0004/1000 VUs, 0 complete and 0 interrupted iterations
+default   [   1% ] 0004/1000 VUs  0m01.2s/3m00.0s
 
-running (0m03.8s), 0005/1000 VUs, 0 complete and 0 interrupted iterations
-default   [   1% ] 0005/1000 VUs  0m01.3s/3m00.0s
+running (0m02.1s), 0008/1000 VUs, 0 complete and 0 interrupted iterations
+default   [   1% ] 0008/1000 VUs  0m02.2s/3m00.0s
 
-running (0m04.8s), 0008/1000 VUs, 0 complete and 0 interrupted iterations
-default   [   1% ] 0008/1000 VUs  0m02.3s/3m00.0s
+running (0m03.1s), 0011/1000 VUs, 2 complete and 0 interrupted iterations
+default   [   2% ] 0011/1000 VUs  0m03.2s/3m00.0s
 
-running (0m05.8s), 0011/1000 VUs, 0 complete and 0 interrupted iterations
-default   [   2% ] 0011/1000 VUs  0m03.3s/3m00.0s
+running (0m04.1s), 0014/1000 VUs, 6 complete and 0 interrupted iterations
+default   [   2% ] 0014/1000 VUs  0m04.2s/3m00.0s
 
-running (0m06.8s), 0015/1000 VUs, 2 complete and 0 interrupted iterations
-default   [   2% ] 0015/1000 VUs  0m04.3s/3m00.0s
+running (0m05.1s), 0018/1000 VUs, 8 complete and 0 interrupted iterations
+default   [   3% ] 0018/1000 VUs  0m05.2s/3m00.0s
 
-running (0m07.8s), 0018/1000 VUs, 5 complete and 0 interrupted iterations
-default   [   3% ] 0018/1000 VUs  0m05.3s/3m00.0s
+running (0m06.1s), 0021/1000 VUs, 12 complete and 0 interrupted iterations
+default   [   3% ] 0021/1000 VUs  0m06.2s/3m00.0s
 
-running (0m08.8s), 0021/1000 VUs, 9 complete and 0 interrupted iterations
-default   [   3% ] 0021/1000 VUs  0m06.3s/3m00.0s
+running (0m07.1s), 0024/1000 VUs, 18 complete and 0 interrupted iterations
+default   [   4% ] 0024/1000 VUs  0m07.2s/3m00.0s
 
-running (0m09.8s), 0025/1000 VUs, 16 complete and 0 interrupted iterations
-default   [   4% ] 0025/1000 VUs  0m07.3s/3m00.0s
+running (0m08.1s), 0028/1000 VUs, 25 complete and 0 interrupted iterations
+default   [   5% ] 0028/1000 VUs  0m08.2s/3m00.0s
 
-running (0m10.8s), 0028/1000 VUs, 22 complete and 0 interrupted iterations
-default   [   5% ] 0028/1000 VUs  0m08.3s/3m00.0s
+running (0m09.1s), 0031/1000 VUs, 29 complete and 0 interrupted iterations
+default   [   5% ] 0031/1000 VUs  0m09.2s/3m00.0s
 
-running (0m11.8s), 0031/1000 VUs, 26 complete and 0 interrupted iterations
-default   [   5% ] 0031/1000 VUs  0m09.3s/3m00.0s
+running (0m10.1s), 0034/1000 VUs, 40 complete and 0 interrupted iterations
+default   [   6% ] 0034/1000 VUs  0m10.2s/3m00.0s
 
-running (0m12.8s), 0034/1000 VUs, 33 complete and 0 interrupted iterations
-default   [   6% ] 0034/1000 VUs  0m10.3s/3m00.0s
+running (0m11.1s), 0037/1000 VUs, 49 complete and 0 interrupted iterations
+default   [   6% ] 0037/1000 VUs  0m11.2s/3m00.0s
 
-running (0m13.8s), 0038/1000 VUs, 42 complete and 0 interrupted iterations
-default   [   6% ] 0038/1000 VUs  0m11.3s/3m00.0s
+running (0m12.1s), 0041/1000 VUs, 59 complete and 0 interrupted iterations
+default   [   7% ] 0041/1000 VUs  0m12.2s/3m00.0s
 
-running (0m14.8s), 0041/1000 VUs, 47 complete and 0 interrupted iterations
-default   [   7% ] 0041/1000 VUs  0m12.3s/3m00.0s
+running (0m13.1s), 0044/1000 VUs, 71 complete and 0 interrupted iterations
+default   [   7% ] 0044/1000 VUs  0m13.2s/3m00.0s
 
-running (0m15.8s), 0044/1000 VUs, 58 complete and 0 interrupted iterations
-default   [   7% ] 0044/1000 VUs  0m13.3s/3m00.0s
+running (0m14.1s), 0047/1000 VUs, 83 complete and 0 interrupted iterations
+default   [   8% ] 0047/1000 VUs  0m14.2s/3m00.0s
 
-running (0m16.8s), 0048/1000 VUs, 69 complete and 0 interrupted iterations
-default   [   8% ] 0048/1000 VUs  0m14.3s/3m00.0s
+running (0m15.1s), 0051/1000 VUs, 94 complete and 0 interrupted iterations
+default   [   8% ] 0051/1000 VUs  0m15.2s/3m00.0s
 
-running (0m17.8s), 0051/1000 VUs, 79 complete and 0 interrupted iterations
-default   [   8% ] 0051/1000 VUs  0m15.3s/3m00.0s
+running (0m16.1s), 0054/1000 VUs, 100 complete and 0 interrupted iterations
+default   [   9% ] 0054/1000 VUs  0m16.2s/3m00.0s
 
-running (0m18.8s), 0054/1000 VUs, 86 complete and 0 interrupted iterations
-default   [   9% ] 0054/1000 VUs  0m16.3s/3m00.0s
+running (0m17.1s), 0057/1000 VUs, 114 complete and 0 interrupted iterations
+default   [  10% ] 0057/1000 VUs  0m17.2s/3m00.0s
 
-running (0m19.8s), 0058/1000 VUs, 90 complete and 0 interrupted iterations
-default   [  10% ] 0058/1000 VUs  0m17.3s/3m00.0s
+running (0m18.1s), 0061/1000 VUs, 127 complete and 0 interrupted iterations
+default   [  10% ] 0061/1000 VUs  0m18.2s/3m00.0s
 
-running (0m20.8s), 0061/1000 VUs, 96 complete and 0 interrupted iterations
-default   [  10% ] 0061/1000 VUs  0m18.3s/3m00.0s
+running (0m19.1s), 0064/1000 VUs, 134 complete and 0 interrupted iterations
+default   [  11% ] 0064/1000 VUs  0m19.2s/3m00.0s
 
-running (0m21.8s), 0064/1000 VUs, 107 complete and 0 interrupted iterations
-default   [  11% ] 0064/1000 VUs  0m19.3s/3m00.0s
+running (0m20.1s), 0067/1000 VUs, 147 complete and 0 interrupted iterations
+default   [  11% ] 0067/1000 VUs  0m20.2s/3m00.0s
+time="2026-05-12T21:07:51+03:00" level=warning msg="Request Failed" error="Post \"http://ab01db7070e7449539e7ad168fbe4855-1647301746.eu-west-1.elb.amazonaws.com:3001/posts\": EOF"
 
-running (0m22.8s), 0067/1000 VUs, 113 complete and 0 interrupted iterations
-default   [  11% ] 0067/1000 VUs  0m20.3s/3m00.0s
+running (0m21.1s), 0070/1000 VUs, 159 complete and 0 interrupted iterations
+default   [  12% ] 0070/1000 VUs  0m21.2s/3m00.0s
 
-running (0m23.8s), 0071/1000 VUs, 123 complete and 0 interrupted iterations
-default   [  12% ] 0071/1000 VUs  0m21.3s/3m00.0s
+running (0m22.1s), 0074/1000 VUs, 165 complete and 0 interrupted iterations
+default   [  12% ] 0074/1000 VUs  0m22.2s/3m00.0s
 
-running (0m24.8s), 0074/1000 VUs, 143 complete and 0 interrupted iterations
-default   [  12% ] 0074/1000 VUs  0m22.3s/3m00.0s
+running (0m23.1s), 0077/1000 VUs, 176 complete and 0 interrupted iterations
+default   [  13% ] 0077/1000 VUs  0m23.2s/3m00.0s
 
-running (0m25.8s), 0077/1000 VUs, 149 complete and 0 interrupted iterations
-default   [  13% ] 0077/1000 VUs  0m23.3s/3m00.0s
+running (0m24.1s), 0080/1000 VUs, 191 complete and 0 interrupted iterations
+default   [  13% ] 0080/1000 VUs  0m24.2s/3m00.0s
 
-running (0m26.8s), 0081/1000 VUs, 158 complete and 0 interrupted iterations
-default   [  13% ] 0081/1000 VUs  0m24.3s/3m00.0s
+running (0m25.1s), 0084/1000 VUs, 205 complete and 0 interrupted iterations
+default   [  14% ] 0084/1000 VUs  0m25.2s/3m00.0s
 
-running (0m27.8s), 0084/1000 VUs, 166 complete and 0 interrupted iterations
-default   [  14% ] 0084/1000 VUs  0m25.3s/3m00.0s
+running (0m26.1s), 0087/1000 VUs, 225 complete and 0 interrupted iterations
+default   [  15% ] 0087/1000 VUs  0m26.2s/3m00.0s
 
-running (0m28.0s), 0085/1000 VUs, 166 complete and 0 interrupted iterations
-default   [  14% ] 0085/1000 VUs  0m25.5s/3m00.0s
+running (0m27.1s), 0090/1000 VUs, 239 complete and 0 interrupted iterations
+default   [  15% ] 0090/1000 VUs  0m27.2s/3m00.0s
 
-running (0m28.1s), 0085/1000 VUs, 169 complete and 0 interrupted iterations
-default   [  14% ] 0085/1000 VUs  0m25.6s/3m00.0s
+running (0m28.1s), 0094/1000 VUs, 256 complete and 0 interrupted iterations
+default   [  16% ] 0094/1000 VUs  0m28.2s/3m00.0s
 
-running (0m28.8s), 0087/1000 VUs, 173 complete and 0 interrupted iterations
-default   [  15% ] 0087/1000 VUs  0m26.3s/3m00.0s
+running (0m29.1s), 0097/1000 VUs, 268 complete and 0 interrupted iterations
+default   [  16% ] 0097/1000 VUs  0m29.2s/3m00.0s
 
-running (0m28.6s), 0091/1000 VUs, 179 complete and 0 interrupted iterations
-default   [  15% ] 0091/1000 VUs  0m27.3s/3m00.0s
+running (0m30.1s), 0101/1000 VUs, 283 complete and 0 interrupted iterations
+default   [  17% ] 0101/1000 VUs  0m30.2s/3m00.0s
 
-running (0m29.6s), 0094/1000 VUs, 187 complete and 0 interrupted iterations
-default   [  16% ] 0094/1000 VUs  0m28.3s/3m00.0s
+running (0m31.1s), 0108/1000 VUs, 288 complete and 0 interrupted iterations
+default   [  17% ] 0108/1000 VUs  0m31.2s/3m00.0s
 
-running (0m30.6s), 0097/1000 VUs, 197 complete and 0 interrupted iterations
-default   [  16% ] 0097/1000 VUs  0m29.3s/3m00.0s
+running (0m32.1s), 0114/1000 VUs, 296 complete and 0 interrupted iterations
+default   [  18% ] 0114/1000 VUs  0m32.2s/3m00.0s
 
-running (0m31.6s), 0101/1000 VUs, 204 complete and 0 interrupted iterations
-default   [  17% ] 0101/1000 VUs  0m30.3s/3m00.0s
+running (0m31.7s), 0121/1000 VUs, 305 complete and 0 interrupted iterations
+default   [  18% ] 0121/1000 VUs  0m33.2s/3m00.0s
 
-running (0m32.6s), 0108/1000 VUs, 210 complete and 0 interrupted iterations
-default   [  17% ] 0108/1000 VUs  0m31.3s/3m00.0s
+running (0m32.7s), 0128/1000 VUs, 311 complete and 0 interrupted iterations
+default   [  19% ] 0128/1000 VUs  0m34.2s/3m00.0s
 
-running (0m33.6s), 0115/1000 VUs, 219 complete and 0 interrupted iterations
-default   [  18% ] 0115/1000 VUs  0m32.3s/3m00.0s
+running (0m33.7s), 0134/1000 VUs, 320 complete and 0 interrupted iterations
+default   [  20% ] 0134/1000 VUs  0m35.2s/3m00.0s
 
-running (0m34.6s), 0121/1000 VUs, 234 complete and 0 interrupted iterations
-default   [  18% ] 0121/1000 VUs  0m33.3s/3m00.0s
+running (0m34.7s), 0141/1000 VUs, 330 complete and 0 interrupted iterations
+default   [  20% ] 0141/1000 VUs  0m36.2s/3m00.0s
 
-running (0m35.6s), 0128/1000 VUs, 244 complete and 0 interrupted iterations
-default   [  19% ] 0128/1000 VUs  0m34.3s/3m00.0s
+running (0m35.7s), 0148/1000 VUs, 346 complete and 0 interrupted iterations
+default   [  21% ] 0148/1000 VUs  0m37.2s/3m00.0s
 
-running (0m36.6s), 0135/1000 VUs, 252 complete and 0 interrupted iterations
-default   [  20% ] 0135/1000 VUs  0m35.3s/3m00.0s
+running (0m36.7s), 0154/1000 VUs, 354 complete and 0 interrupted iterations
+default   [  21% ] 0154/1000 VUs  0m38.2s/3m00.0s
 
-running (0m37.6s), 0141/1000 VUs, 262 complete and 0 interrupted iterations
-default   [  20% ] 0141/1000 VUs  0m36.3s/3m00.0s
+running (0m37.7s), 0161/1000 VUs, 376 complete and 0 interrupted iterations
+default   [  22% ] 0161/1000 VUs  0m39.2s/3m00.0s
 
-running (0m38.6s), 0148/1000 VUs, 269 complete and 0 interrupted iterations
-default   [  21% ] 0148/1000 VUs  0m37.3s/3m00.0s
+running (0m38.7s), 0168/1000 VUs, 400 complete and 0 interrupted iterations
+default   [  22% ] 0168/1000 VUs  0m40.2s/3m00.0s
 
-running (0m39.6s), 0155/1000 VUs, 277 complete and 0 interrupted iterations
-default   [  21% ] 0155/1000 VUs  0m38.3s/3m00.0s
+running (0m39.7s), 0174/1000 VUs, 423 complete and 0 interrupted iterations
+default   [  23% ] 0174/1000 VUs  0m41.2s/3m00.0s
 
-running (0m40.6s), 0161/1000 VUs, 285 complete and 0 interrupted iterations
-default   [  22% ] 0161/1000 VUs  0m39.3s/3m00.0s
+running (0m40.7s), 0181/1000 VUs, 445 complete and 0 interrupted iterations
+default   [  23% ] 0181/1000 VUs  0m42.2s/3m00.0s
 
-running (0m41.6s), 0168/1000 VUs, 291 complete and 0 interrupted iterations
-default   [  22% ] 0168/1000 VUs  0m40.3s/3m00.0s
+running (0m41.7s), 0188/1000 VUs, 467 complete and 0 interrupted iterations
+default   [  24% ] 0188/1000 VUs  0m43.2s/3m00.0s
 
-running (0m42.6s), 0175/1000 VUs, 301 complete and 0 interrupted iterations
-default   [  23% ] 0175/1000 VUs  0m41.3s/3m00.0s
+running (0m42.7s), 0194/1000 VUs, 487 complete and 0 interrupted iterations
+default   [  25% ] 0194/1000 VUs  0m44.2s/3m00.0s
 
-running (0m43.6s), 0181/1000 VUs, 303 complete and 0 interrupted iterations
-default   [  23% ] 0181/1000 VUs  0m42.3s/3m00.0s
+running (0m43.7s), 0201/1000 VUs, 509 complete and 0 interrupted iterations
+default   [  25% ] 0201/1000 VUs  0m45.2s/3m00.0s
 
-running (0m44.6s), 0188/1000 VUs, 311 complete and 0 interrupted iterations
-default   [  24% ] 0188/1000 VUs  0m43.3s/3m00.0s
+running (0m44.7s), 0208/1000 VUs, 532 complete and 0 interrupted iterations
+default   [  26% ] 0208/1000 VUs  0m46.2s/3m00.0s
 
-running (0m45.6s), 0195/1000 VUs, 316 complete and 0 interrupted iterations
-default   [  25% ] 0195/1000 VUs  0m44.3s/3m00.0s
+running (0m45.7s), 0214/1000 VUs, 555 complete and 0 interrupted iterations
+default   [  26% ] 0214/1000 VUs  0m47.2s/3m00.0s
 
-running (0m46.6s), 0201/1000 VUs, 325 complete and 0 interrupted iterations
-default   [  25% ] 0201/1000 VUs  0m45.3s/3m00.0s
+running (0m46.7s), 0221/1000 VUs, 583 complete and 0 interrupted iterations
+default   [  27% ] 0221/1000 VUs  0m48.2s/3m00.0s
 
-running (0m47.6s), 0208/1000 VUs, 341 complete and 0 interrupted iterations
-default   [  26% ] 0208/1000 VUs  0m46.3s/3m00.0s
+running (0m47.7s), 0228/1000 VUs, 608 complete and 0 interrupted iterations
+default   [  27% ] 0228/1000 VUs  0m49.2s/3m00.0s
 
-running (0m48.6s), 0215/1000 VUs, 362 complete and 0 interrupted iterations
-default   [  26% ] 0215/1000 VUs  0m47.3s/3m00.0s
+running (0m48.7s), 0234/1000 VUs, 631 complete and 0 interrupted iterations
+default   [  28% ] 0234/1000 VUs  0m50.2s/3m00.0s
 
-running (0m49.6s), 0221/1000 VUs, 364 complete and 0 interrupted iterations
-default   [  27% ] 0221/1000 VUs  0m48.3s/3m00.0s
+running (0m49.7s), 0241/1000 VUs, 650 complete and 0 interrupted iterations
+default   [  28% ] 0241/1000 VUs  0m51.2s/3m00.0s
 
-running (0m50.6s), 0228/1000 VUs, 374 complete and 0 interrupted iterations
-default   [  27% ] 0228/1000 VUs  0m49.3s/3m00.0s
+running (0m50.7s), 0248/1000 VUs, 670 complete and 0 interrupted iterations
+default   [  29% ] 0248/1000 VUs  0m52.2s/3m00.0s
 
-running (0m51.6s), 0235/1000 VUs, 376 complete and 0 interrupted iterations
-default   [  28% ] 0235/1000 VUs  0m50.3s/3m00.0s
+running (0m51.7s), 0254/1000 VUs, 692 complete and 0 interrupted iterations
+default   [  30% ] 0254/1000 VUs  0m53.2s/3m00.0s
 
-running (0m52.6s), 0241/1000 VUs, 381 complete and 0 interrupted iterations
-default   [  28% ] 0241/1000 VUs  0m51.3s/3m00.0s
+running (0m52.7s), 0261/1000 VUs, 718 complete and 0 interrupted iterations
+default   [  30% ] 0261/1000 VUs  0m54.2s/3m00.0s
 
-running (0m53.6s), 0248/1000 VUs, 389 complete and 0 interrupted iterations
-default   [  29% ] 0248/1000 VUs  0m52.3s/3m00.0s
+running (0m53.7s), 0268/1000 VUs, 734 complete and 0 interrupted iterations
+default   [  31% ] 0268/1000 VUs  0m55.2s/3m00.0s
 
-running (0m54.6s), 0255/1000 VUs, 391 complete and 0 interrupted iterations
-default   [  30% ] 0255/1000 VUs  0m53.3s/3m00.0s
+running (0m54.7s), 0274/1000 VUs, 756 complete and 0 interrupted iterations
+default   [  31% ] 0274/1000 VUs  0m56.2s/3m00.0s
 
-running (0m55.6s), 0261/1000 VUs, 392 complete and 0 interrupted iterations
-default   [  30% ] 0261/1000 VUs  0m54.3s/3m00.0s
+running (0m55.7s), 0281/1000 VUs, 780 complete and 0 interrupted iterations
+default   [  32% ] 0281/1000 VUs  0m57.2s/3m00.0s
 
-running (0m56.6s), 0268/1000 VUs, 396 complete and 0 interrupted iterations
-default   [  31% ] 0268/1000 VUs  0m55.3s/3m00.0s
+running (0m56.7s), 0288/1000 VUs, 810 complete and 0 interrupted iterations
+default   [  32% ] 0288/1000 VUs  0m58.2s/3m00.0s
 
-running (0m57.6s), 0275/1000 VUs, 404 complete and 0 interrupted iterations
-default   [  31% ] 0275/1000 VUs  0m56.3s/3m00.0s
+running (0m57.7s), 0294/1000 VUs, 838 complete and 0 interrupted iterations
+default   [  33% ] 0294/1000 VUs  0m59.2s/3m00.0s
 
-running (0m58.6s), 0281/1000 VUs, 408 complete and 0 interrupted iterations
-default   [  32% ] 0281/1000 VUs  0m57.3s/3m00.0s
+running (0m58.7s), 0301/1000 VUs, 870 complete and 0 interrupted iterations
+default   [  33% ] 0301/1000 VUs  1m00.2s/3m00.0s
 
-running (0m59.6s), 0288/1000 VUs, 422 complete and 0 interrupted iterations
-default   [  32% ] 0288/1000 VUs  0m58.3s/3m00.0s
+running (0m59.7s), 0308/1000 VUs, 893 complete and 0 interrupted iterations
+default   [  34% ] 0308/1000 VUs  1m01.2s/3m00.0s
 
-running (0m59.4s), 0295/1000 VUs, 441 complete and 0 interrupted iterations
-default   [  33% ] 0295/1000 VUs  0m59.3s/3m00.0s
+running (1m00.7s), 0314/1000 VUs, 916 complete and 0 interrupted iterations
+default   [  35% ] 0314/1000 VUs  1m02.2s/3m00.0s
 
-running (1m00.4s), 0301/1000 VUs, 451 complete and 0 interrupted iterations
-default   [  33% ] 0301/1000 VUs  1m00.3s/3m00.0s
+running (1m01.7s), 0321/1000 VUs, 941 complete and 0 interrupted iterations
+default   [  35% ] 0321/1000 VUs  1m03.2s/3m00.0s
 
-running (1m01.4s), 0308/1000 VUs, 461 complete and 0 interrupted iterations
-default   [  34% ] 0308/1000 VUs  1m01.3s/3m00.0s
+running (1m02.7s), 0328/1000 VUs, 964 complete and 0 interrupted iterations
+default   [  36% ] 0328/1000 VUs  1m04.2s/3m00.0s
 
-running (1m02.4s), 0315/1000 VUs, 470 complete and 0 interrupted iterations
-default   [  35% ] 0315/1000 VUs  1m02.3s/3m00.0s
+running (1m02.4s), 0334/1000 VUs, 979 complete and 0 interrupted iterations
+default   [  36% ] 0334/1000 VUs  1m05.2s/3m00.0s
 
-running (1m03.4s), 0321/1000 VUs, 479 complete and 0 interrupted iterations
-default   [  35% ] 0321/1000 VUs  1m03.3s/3m00.0s
+running (1m03.4s), 0341/1000 VUs, 1008 complete and 0 interrupted iterations
+default   [  37% ] 0341/1000 VUs  1m06.2s/3m00.0s
 
-running (1m04.4s), 0328/1000 VUs, 479 complete and 0 interrupted iterations
-default   [  36% ] 0328/1000 VUs  1m04.3s/3m00.0s
+running (1m04.4s), 0348/1000 VUs, 1028 complete and 0 interrupted iterations
+default   [  37% ] 0348/1000 VUs  1m07.2s/3m00.0s
 
-running (1m05.4s), 0335/1000 VUs, 489 complete and 0 interrupted iterations
-default   [  36% ] 0335/1000 VUs  1m05.3s/3m00.0s
+running (1m05.4s), 0354/1000 VUs, 1044 complete and 0 interrupted iterations
+default   [  38% ] 0354/1000 VUs  1m08.2s/3m00.0s
 
-running (1m06.4s), 0341/1000 VUs, 494 complete and 0 interrupted iterations
-default   [  37% ] 0341/1000 VUs  1m06.3s/3m00.0s
+running (1m06.4s), 0361/1000 VUs, 1060 complete and 0 interrupted iterations
+default   [  38% ] 0361/1000 VUs  1m09.2s/3m00.0s
 
-running (1m07.4s), 0348/1000 VUs, 494 complete and 0 interrupted iterations
-default   [  37% ] 0348/1000 VUs  1m07.3s/3m00.0s
+running (1m07.4s), 0368/1000 VUs, 1079 complete and 0 interrupted iterations
+default   [  39% ] 0368/1000 VUs  1m10.2s/3m00.0s
 
-running (1m08.4s), 0355/1000 VUs, 494 complete and 0 interrupted iterations
-default   [  38% ] 0355/1000 VUs  1m08.3s/3m00.0s
+running (1m08.4s), 0374/1000 VUs, 1108 complete and 0 interrupted iterations
+default   [  40% ] 0374/1000 VUs  1m11.2s/3m00.0s
 
-running (1m09.4s), 0361/1000 VUs, 506 complete and 0 interrupted iterations
-default   [  38% ] 0361/1000 VUs  1m09.3s/3m00.0s
+running (1m09.4s), 0381/1000 VUs, 1129 complete and 0 interrupted iterations
+default   [  40% ] 0381/1000 VUs  1m12.2s/3m00.0s
 
-running (1m10.4s), 0368/1000 VUs, 518 complete and 0 interrupted iterations
-default   [  39% ] 0368/1000 VUs  1m10.3s/3m00.0s
+running (1m10.4s), 0388/1000 VUs, 1144 complete and 0 interrupted iterations
+default   [  41% ] 0388/1000 VUs  1m13.2s/3m00.0s
 
-running (1m11.4s), 0375/1000 VUs, 525 complete and 0 interrupted iterations
-default   [  40% ] 0375/1000 VUs  1m11.3s/3m00.0s
+running (1m11.4s), 0394/1000 VUs, 1156 complete and 0 interrupted iterations
+default   [  41% ] 0394/1000 VUs  1m14.2s/3m00.0s
 
-running (1m12.4s), 0381/1000 VUs, 530 complete and 0 interrupted iterations
-default   [  40% ] 0381/1000 VUs  1m12.3s/3m00.0s
+running (1m12.4s), 0401/1000 VUs, 1165 complete and 0 interrupted iterations
+default   [  42% ] 0401/1000 VUs  1m15.2s/3m00.0s
 
-running (1m13.4s), 0388/1000 VUs, 537 complete and 0 interrupted iterations
-default   [  41% ] 0388/1000 VUs  1m13.3s/3m00.0s
+running (1m13.4s), 0408/1000 VUs, 1182 complete and 0 interrupted iterations
+default   [  42% ] 0408/1000 VUs  1m16.2s/3m00.0s
 
-running (1m14.4s), 0395/1000 VUs, 548 complete and 0 interrupted iterations
-default   [  41% ] 0395/1000 VUs  1m14.3s/3m00.0s
+running (1m14.4s), 0414/1000 VUs, 1202 complete and 0 interrupted iterations
+default   [  43% ] 0414/1000 VUs  1m17.2s/3m00.0s
 
-running (1m15.4s), 0401/1000 VUs, 561 complete and 0 interrupted iterations
-default   [  42% ] 0401/1000 VUs  1m15.3s/3m00.0s
+running (1m15.4s), 0421/1000 VUs, 1229 complete and 0 interrupted iterations
+default   [  43% ] 0421/1000 VUs  1m18.2s/3m00.0s
 
-running (1m16.4s), 0408/1000 VUs, 572 complete and 0 interrupted iterations
-default   [  42% ] 0408/1000 VUs  1m16.3s/3m00.0s
+running (1m16.4s), 0428/1000 VUs, 1257 complete and 0 interrupted iterations
+default   [  44% ] 0428/1000 VUs  1m19.2s/3m00.0s
 
-running (1m17.4s), 0415/1000 VUs, 575 complete and 0 interrupted iterations
-default   [  43% ] 0415/1000 VUs  1m17.3s/3m00.0s
+running (1m17.4s), 0434/1000 VUs, 1287 complete and 0 interrupted iterations
+default   [  45% ] 0434/1000 VUs  1m20.2s/3m00.0s
 
-running (1m18.4s), 0421/1000 VUs, 582 complete and 0 interrupted iterations
-default   [  43% ] 0421/1000 VUs  1m18.3s/3m00.0s
+running (1m18.4s), 0441/1000 VUs, 1311 complete and 0 interrupted iterations
+default   [  45% ] 0441/1000 VUs  1m21.2s/3m00.0s
 
-running (1m19.4s), 0428/1000 VUs, 588 complete and 0 interrupted iterations
-default   [  44% ] 0428/1000 VUs  1m19.3s/3m00.0s
+running (1m19.4s), 0448/1000 VUs, 1353 complete and 0 interrupted iterations
+default   [  46% ] 0448/1000 VUs  1m22.2s/3m00.0s
 
-running (1m20.4s), 0435/1000 VUs, 591 complete and 0 interrupted iterations
-default   [  45% ] 0435/1000 VUs  1m20.3s/3m00.0s
+running (1m20.4s), 0454/1000 VUs, 1381 complete and 0 interrupted iterations
+default   [  46% ] 0454/1000 VUs  1m23.2s/3m00.0s
 
-running (1m21.4s), 0441/1000 VUs, 601 complete and 0 interrupted iterations
-default   [  45% ] 0441/1000 VUs  1m21.3s/3m00.0s
+running (1m21.4s), 0461/1000 VUs, 1394 complete and 0 interrupted iterations
+default   [  47% ] 0461/1000 VUs  1m24.2s/3m00.0s
 
-running (1m22.4s), 0448/1000 VUs, 620 complete and 0 interrupted iterations
-default   [  46% ] 0448/1000 VUs  1m22.3s/3m00.0s
+running (1m22.4s), 0468/1000 VUs, 1405 complete and 0 interrupted iterations
+default   [  47% ] 0468/1000 VUs  1m25.2s/3m00.0s
 
-running (1m23.4s), 0455/1000 VUs, 638 complete and 0 interrupted iterations
-default   [  46% ] 0455/1000 VUs  1m23.3s/3m00.0s
+running (1m23.4s), 0474/1000 VUs, 1407 complete and 0 interrupted iterations
+default   [  48% ] 0474/1000 VUs  1m26.2s/3m00.0s
 
-running (1m24.4s), 0461/1000 VUs, 640 complete and 0 interrupted iterations
-default   [  47% ] 0461/1000 VUs  1m24.3s/3m00.0s
+running (1m24.4s), 0481/1000 VUs, 1427 complete and 0 interrupted iterations
+default   [  48% ] 0481/1000 VUs  1m27.2s/3m00.0s
 
-running (1m25.4s), 0468/1000 VUs, 643 complete and 0 interrupted iterations
-default   [  47% ] 0468/1000 VUs  1m25.3s/3m00.0s
+running (1m25.4s), 0488/1000 VUs, 1448 complete and 0 interrupted iterations
+default   [  49% ] 0488/1000 VUs  1m28.2s/3m00.0s
 
-running (1m26.4s), 0475/1000 VUs, 644 complete and 0 interrupted iterations
-default   [  48% ] 0475/1000 VUs  1m26.3s/3m00.0s
+running (1m26.4s), 0494/1000 VUs, 1471 complete and 0 interrupted iterations
+default   [  50% ] 0494/1000 VUs  1m29.2s/3m00.0s
 
-running (1m27.4s), 0481/1000 VUs, 644 complete and 0 interrupted iterations
-default   [  48% ] 0481/1000 VUs  1m27.3s/3m00.0s
+running (1m27.4s), 0501/1000 VUs, 1497 complete and 0 interrupted iterations
+default   [  50% ] 0501/1000 VUs  1m30.2s/3m00.0s
 
-running (1m28.4s), 0488/1000 VUs, 644 complete and 0 interrupted iterations
-default   [  49% ] 0488/1000 VUs  1m28.3s/3m00.0s
+running (1m28.4s), 0510/1000 VUs, 1523 complete and 0 interrupted iterations
+default   [  51% ] 0510/1000 VUs  1m31.2s/3m00.0s
 
-running (1m29.4s), 0495/1000 VUs, 649 complete and 0 interrupted iterations
-default   [  50% ] 0495/1000 VUs  1m29.3s/3m00.0s
+running (1m29.4s), 0518/1000 VUs, 1561 complete and 0 interrupted iterations
+default   [  51% ] 0518/1000 VUs  1m32.2s/3m00.0s
 
-running (1m30.4s), 0502/1000 VUs, 664 complete and 0 interrupted iterations
-default   [  50% ] 0502/1000 VUs  1m30.3s/3m00.0s
+running (1m30.4s), 0526/1000 VUs, 1583 complete and 0 interrupted iterations
+default   [  52% ] 0526/1000 VUs  1m33.2s/3m00.0s
 
-running (1m30.2s), 0510/1000 VUs, 676 complete and 0 interrupted iterations
-default   [  51% ] 0510/1000 VUs  1m31.3s/3m00.0s
+running (1m31.4s), 0535/1000 VUs, 1598 complete and 0 interrupted iterations
+default   [  52% ] 0535/1000 VUs  1m34.2s/3m00.0s
 
-running (1m31.2s), 0519/1000 VUs, 683 complete and 0 interrupted iterations
-default   [  51% ] 0519/1000 VUs  1m32.3s/3m00.0s
+running (1m32.4s), 0543/1000 VUs, 1622 complete and 0 interrupted iterations
+default   [  53% ] 0543/1000 VUs  1m35.2s/3m00.0s
 
-running (1m32.2s), 0527/1000 VUs, 688 complete and 0 interrupted iterations
-default   [  52% ] 0527/1000 VUs  1m33.3s/3m00.0s
+running (1m33.4s), 0551/1000 VUs, 1650 complete and 0 interrupted iterations
+default   [  53% ] 0551/1000 VUs  1m36.2s/3m00.0s
 
-running (1m33.2s), 0535/1000 VUs, 696 complete and 0 interrupted iterations
-default   [  52% ] 0535/1000 VUs  1m34.3s/3m00.0s
+running (1m33.0s), 0560/1000 VUs, 1672 complete and 0 interrupted iterations
+default   [  54% ] 0560/1000 VUs  1m37.2s/3m00.0s
 
-running (1m34.2s), 0544/1000 VUs, 708 complete and 0 interrupted iterations
-default   [  53% ] 0544/1000 VUs  1m35.3s/3m00.0s
+running (1m34.0s), 0568/1000 VUs, 1690 complete and 0 interrupted iterations
+default   [  55% ] 0568/1000 VUs  1m38.2s/3m00.0s
 
-running (1m35.2s), 0552/1000 VUs, 717 complete and 0 interrupted iterations
-default   [  53% ] 0552/1000 VUs  1m36.3s/3m00.0s
+running (1m35.0s), 0576/1000 VUs, 1713 complete and 0 interrupted iterations
+default   [  55% ] 0576/1000 VUs  1m39.2s/3m00.0s
 
-running (1m36.2s), 0560/1000 VUs, 717 complete and 0 interrupted iterations
-default   [  54% ] 0560/1000 VUs  1m37.3s/3m00.0s
+running (1m36.0s), 0585/1000 VUs, 1728 complete and 0 interrupted iterations
+default   [  56% ] 0585/1000 VUs  1m40.2s/3m00.0s
 
-running (1m37.2s), 0569/1000 VUs, 718 complete and 0 interrupted iterations
-default   [  55% ] 0569/1000 VUs  1m38.3s/3m00.0s
+running (1m37.0s), 0593/1000 VUs, 1735 complete and 0 interrupted iterations
+default   [  56% ] 0593/1000 VUs  1m41.2s/3m00.0s
 
-running (1m38.2s), 0577/1000 VUs, 720 complete and 0 interrupted iterations
-default   [  55% ] 0577/1000 VUs  1m39.3s/3m00.0s
+running (1m38.0s), 0601/1000 VUs, 1740 complete and 0 interrupted iterations
+default   [  57% ] 0601/1000 VUs  1m42.2s/3m00.0s
 
-running (1m39.2s), 0585/1000 VUs, 738 complete and 0 interrupted iterations
-default   [  56% ] 0585/1000 VUs  1m40.3s/3m00.0s
+running (1m39.0s), 0610/1000 VUs, 1754 complete and 0 interrupted iterations
+default   [  57% ] 0610/1000 VUs  1m43.2s/3m00.0s
 
-running (1m40.2s), 0594/1000 VUs, 756 complete and 0 interrupted iterations
-default   [  56% ] 0594/1000 VUs  1m41.3s/3m00.0s
+running (1m40.0s), 0618/1000 VUs, 1796 complete and 0 interrupted iterations
+default   [  58% ] 0618/1000 VUs  1m44.2s/3m00.0s
 
-running (1m41.2s), 0602/1000 VUs, 761 complete and 0 interrupted iterations
-default   [  57% ] 0602/1000 VUs  1m42.3s/3m00.0s
+running (1m41.0s), 0626/1000 VUs, 1805 complete and 0 interrupted iterations
+default   [  58% ] 0626/1000 VUs  1m45.2s/3m00.0s
 
-running (1m42.2s), 0610/1000 VUs, 776 complete and 0 interrupted iterations
-default   [  57% ] 0610/1000 VUs  1m43.3s/3m00.0s
+running (1m42.0s), 0635/1000 VUs, 1811 complete and 0 interrupted iterations
+default   [  59% ] 0635/1000 VUs  1m46.2s/3m00.0s
 
-running (1m43.2s), 0619/1000 VUs, 783 complete and 0 interrupted iterations
-default   [  58% ] 0619/1000 VUs  1m44.3s/3m00.0s
+running (1m43.0s), 0643/1000 VUs, 1828 complete and 0 interrupted iterations
+default   [  60% ] 0643/1000 VUs  1m47.2s/3m00.0s
 
-running (1m44.2s), 0627/1000 VUs, 802 complete and 0 interrupted iterations
-default   [  58% ] 0627/1000 VUs  1m45.3s/3m00.0s
+running (1m44.0s), 0651/1000 VUs, 1843 complete and 0 interrupted iterations
+default   [  60% ] 0651/1000 VUs  1m48.2s/3m00.0s
 
-running (1m45.2s), 0635/1000 VUs, 829 complete and 0 interrupted iterations
-default   [  59% ] 0635/1000 VUs  1m46.3s/3m00.0s
+running (1m45.0s), 0660/1000 VUs, 1860 complete and 0 interrupted iterations
+default   [  61% ] 0660/1000 VUs  1m49.2s/3m00.0s
 
-running (1m46.2s), 0644/1000 VUs, 846 complete and 0 interrupted iterations
-default   [  60% ] 0644/1000 VUs  1m47.3s/3m00.0s
+running (1m46.0s), 0668/1000 VUs, 1883 complete and 0 interrupted iterations
+default   [  61% ] 0668/1000 VUs  1m50.2s/3m00.0s
 
-running (1m47.2s), 0652/1000 VUs, 862 complete and 0 interrupted iterations
-default   [  60% ] 0652/1000 VUs  1m48.3s/3m00.0s
+running (1m47.0s), 0676/1000 VUs, 1904 complete and 0 interrupted iterations
+default   [  62% ] 0676/1000 VUs  1m51.2s/3m00.0s
 
-running (1m48.2s), 0660/1000 VUs, 872 complete and 0 interrupted iterations
-default   [  61% ] 0660/1000 VUs  1m49.3s/3m00.0s
+running (1m48.0s), 0685/1000 VUs, 1925 complete and 0 interrupted iterations
+default   [  62% ] 0685/1000 VUs  1m52.2s/3m00.0s
 
-running (1m49.2s), 0669/1000 VUs, 883 complete and 0 interrupted iterations
-default   [  61% ] 0669/1000 VUs  1m50.3s/3m00.0s
+running (1m49.0s), 0693/1000 VUs, 1933 complete and 0 interrupted iterations
+default   [  63% ] 0693/1000 VUs  1m53.2s/3m00.0s
 
-running (1m50.2s), 0677/1000 VUs, 899 complete and 0 interrupted iterations
-default   [  62% ] 0677/1000 VUs  1m51.3s/3m00.0s
+running (1m50.0s), 0701/1000 VUs, 1957 complete and 0 interrupted iterations
+default   [  63% ] 0701/1000 VUs  1m54.2s/3m00.0s
 
-running (1m51.2s), 0685/1000 VUs, 901 complete and 0 interrupted iterations
-default   [  62% ] 0685/1000 VUs  1m52.3s/3m00.0s
+running (1m51.0s), 0710/1000 VUs, 1991 complete and 0 interrupted iterations
+default   [  64% ] 0710/1000 VUs  1m55.2s/3m00.0s
 
-running (1m52.2s), 0694/1000 VUs, 910 complete and 0 interrupted iterations
-default   [  63% ] 0694/1000 VUs  1m53.3s/3m00.0s
+running (1m52.0s), 0718/1000 VUs, 2000 complete and 0 interrupted iterations
+default   [  65% ] 0718/1000 VUs  1m56.2s/3m00.0s
 
-running (1m53.2s), 0702/1000 VUs, 914 complete and 0 interrupted iterations
-default   [  63% ] 0702/1000 VUs  1m54.3s/3m00.0s
+running (1m53.0s), 0726/1000 VUs, 2024 complete and 0 interrupted iterations
+default   [  65% ] 0726/1000 VUs  1m57.2s/3m00.0s
 
-running (1m54.2s), 0710/1000 VUs, 916 complete and 0 interrupted iterations
-default   [  64% ] 0710/1000 VUs  1m55.3s/3m00.0s
+running (1m54.0s), 0735/1000 VUs, 2043 complete and 0 interrupted iterations
+default   [  66% ] 0735/1000 VUs  1m58.2s/3m00.0s
 
-running (1m55.2s), 0719/1000 VUs, 919 complete and 0 interrupted iterations
-default   [  65% ] 0719/1000 VUs  1m56.3s/3m00.0s
+running (1m55.0s), 0743/1000 VUs, 2079 complete and 0 interrupted iterations
+default   [  66% ] 0743/1000 VUs  1m59.2s/3m00.0s
 
-running (1m56.2s), 0727/1000 VUs, 922 complete and 0 interrupted iterations
-default   [  65% ] 0727/1000 VUs  1m57.3s/3m00.0s
+running (1m56.0s), 0751/1000 VUs, 2117 complete and 0 interrupted iterations
+default   [  67% ] 0751/1000 VUs  2m00.2s/3m00.0s
 
-running (1m57.2s), 0735/1000 VUs, 923 complete and 0 interrupted iterations
-default   [  66% ] 0735/1000 VUs  1m58.3s/3m00.0s
+running (1m57.0s), 0760/1000 VUs, 2144 complete and 0 interrupted iterations
+default   [  67% ] 0760/1000 VUs  2m01.2s/3m00.0s
 
-running (1m58.2s), 0744/1000 VUs, 926 complete and 0 interrupted iterations
-default   [  66% ] 0744/1000 VUs  1m59.3s/3m00.0s
+running (1m58.0s), 0768/1000 VUs, 2157 complete and 0 interrupted iterations
+default   [  68% ] 0768/1000 VUs  2m02.2s/3m00.0s
 
-running (1m59.2s), 0752/1000 VUs, 931 complete and 0 interrupted iterations
-default   [  67% ] 0752/1000 VUs  2m00.3s/3m00.0s
+running (1m59.0s), 0776/1000 VUs, 2170 complete and 0 interrupted iterations
+default   [  68% ] 0776/1000 VUs  2m03.2s/3m00.0s
 
-running (2m00.2s), 0760/1000 VUs, 934 complete and 0 interrupted iterations
-default   [  67% ] 0760/1000 VUs  2m01.3s/3m00.0s
+running (2m00.0s), 0785/1000 VUs, 2190 complete and 0 interrupted iterations
+default   [  69% ] 0785/1000 VUs  2m04.2s/3m00.0s
 
-running (2m01.2s), 0769/1000 VUs, 936 complete and 0 interrupted iterations
-default   [  68% ] 0769/1000 VUs  2m02.3s/3m00.0s
+running (2m01.0s), 0793/1000 VUs, 2196 complete and 0 interrupted iterations
+default   [  70% ] 0793/1000 VUs  2m05.2s/3m00.0s
 
-running (2m01.0s), 0777/1000 VUs, 939 complete and 0 interrupted iterations
-default   [  68% ] 0777/1000 VUs  2m03.3s/3m00.0s
+running (2m02.0s), 0801/1000 VUs, 2218 complete and 0 interrupted iterations
+default   [  70% ] 0801/1000 VUs  2m06.2s/3m00.0s
 
-running (2m02.0s), 0785/1000 VUs, 941 complete and 0 interrupted iterations
-default   [  69% ] 0785/1000 VUs  2m04.3s/3m00.0s
+running (2m03.0s), 0810/1000 VUs, 2229 complete and 0 interrupted iterations
+default   [  71% ] 0810/1000 VUs  2m07.2s/3m00.0s
 
-running (2m03.0s), 0794/1000 VUs, 942 complete and 0 interrupted iterations
-default   [  70% ] 0794/1000 VUs  2m05.3s/3m00.0s
+running (2m04.0s), 0818/1000 VUs, 2235 complete and 0 interrupted iterations
+default   [  71% ] 0818/1000 VUs  2m08.2s/3m00.0s
 
-running (2m04.0s), 0802/1000 VUs, 943 complete and 0 interrupted iterations
-default   [  70% ] 0802/1000 VUs  2m06.3s/3m00.0s
+running (2m05.0s), 0826/1000 VUs, 2245 complete and 0 interrupted iterations
+default   [  72% ] 0826/1000 VUs  2m09.2s/3m00.0s
 
-running (2m05.0s), 0810/1000 VUs, 947 complete and 0 interrupted iterations
-default   [  71% ] 0810/1000 VUs  2m07.3s/3m00.0s
+running (2m04.6s), 0835/1000 VUs, 2260 complete and 0 interrupted iterations
+default   [  72% ] 0835/1000 VUs  2m10.2s/3m00.0s
 
-running (2m06.0s), 0819/1000 VUs, 949 complete and 0 interrupted iterations
-default   [  71% ] 0819/1000 VUs  2m08.3s/3m00.0s
+running (2m05.6s), 0843/1000 VUs, 2275 complete and 0 interrupted iterations
+default   [  73% ] 0843/1000 VUs  2m11.2s/3m00.0s
 
-running (2m07.0s), 0827/1000 VUs, 950 complete and 0 interrupted iterations
-default   [  72% ] 0827/1000 VUs  2m09.3s/3m00.0s
+running (2m06.6s), 0851/1000 VUs, 2296 complete and 0 interrupted iterations
+default   [  73% ] 0851/1000 VUs  2m12.2s/3m00.0s
 
-running (2m08.0s), 0835/1000 VUs, 956 complete and 0 interrupted iterations
-default   [  72% ] 0835/1000 VUs  2m10.3s/3m00.0s
+running (2m07.6s), 0860/1000 VUs, 2336 complete and 0 interrupted iterations
+default   [  74% ] 0860/1000 VUs  2m13.2s/3m00.0s
 
-running (2m09.0s), 0844/1000 VUs, 963 complete and 0 interrupted iterations
-default   [  73% ] 0844/1000 VUs  2m11.3s/3m00.0s
+running (2m08.7s), 0868/1000 VUs, 2370 complete and 0 interrupted iterations
+default   [  75% ] 0868/1000 VUs  2m14.2s/3m00.0s
 
-running (2m10.0s), 0852/1000 VUs, 966 complete and 0 interrupted iterations
-default   [  73% ] 0852/1000 VUs  2m12.3s/3m00.0s
-time="2026-05-12T20:08:50+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m09.7s), 0876/1000 VUs, 2392 complete and 0 interrupted iterations
+default   [  75% ] 0876/1000 VUs  2m15.2s/3m00.0s
 
-running (2m11.0s), 0860/1000 VUs, 971 complete and 0 interrupted iterations
-default   [  74% ] 0860/1000 VUs  2m13.3s/3m00.0s
-time="2026-05-12T20:08:51+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:51+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m10.6s), 0885/1000 VUs, 2420 complete and 0 interrupted iterations
+default   [  76% ] 0885/1000 VUs  2m16.2s/3m00.0s
 
-running (2m12.0s), 0869/1000 VUs, 979 complete and 0 interrupted iterations
-default   [  75% ] 0869/1000 VUs  2m14.3s/3m00.0s
-time="2026-05-12T20:08:52+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:52+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m11.6s), 0893/1000 VUs, 2445 complete and 0 interrupted iterations
+default   [  76% ] 0893/1000 VUs  2m17.2s/3m00.0s
 
-running (2m13.0s), 0877/1000 VUs, 986 complete and 0 interrupted iterations
-default   [  75% ] 0877/1000 VUs  2m15.3s/3m00.0s
+running (2m12.7s), 0901/1000 VUs, 2478 complete and 0 interrupted iterations
+default   [  77% ] 0901/1000 VUs  2m18.2s/3m00.0s
 
-running (2m14.0s), 0885/1000 VUs, 988 complete and 0 interrupted iterations
-default   [  76% ] 0885/1000 VUs  2m16.3s/3m00.0s
-time="2026-05-12T20:08:54+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:55+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m13.7s), 0910/1000 VUs, 2537 complete and 0 interrupted iterations
+default   [  77% ] 0910/1000 VUs  2m19.2s/3m00.0s
 
-running (2m15.0s), 0894/1000 VUs, 990 complete and 0 interrupted iterations
-default   [  76% ] 0894/1000 VUs  2m17.3s/3m00.0s
-time="2026-05-12T20:08:55+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:55+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:55+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m14.6s), 0918/1000 VUs, 2568 complete and 0 interrupted iterations
+default   [  78% ] 0918/1000 VUs  2m20.2s/3m00.0s
 
-running (2m16.0s), 0902/1000 VUs, 996 complete and 0 interrupted iterations
-default   [  77% ] 0902/1000 VUs  2m18.3s/3m00.0s
-time="2026-05-12T20:08:56+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:56+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m15.7s), 0926/1000 VUs, 2598 complete and 0 interrupted iterations
+default   [  78% ] 0926/1000 VUs  2m21.2s/3m00.0s
 
-running (2m17.0s), 0910/1000 VUs, 1006 complete and 0 interrupted iterations
-default   [  77% ] 0910/1000 VUs  2m19.3s/3m00.0s
-time="2026-05-12T20:08:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:58+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m16.6s), 0935/1000 VUs, 2622 complete and 0 interrupted iterations
+default   [  79% ] 0935/1000 VUs  2m22.2s/3m00.0s
 
-running (2m18.0s), 0919/1000 VUs, 1015 complete and 0 interrupted iterations
-default   [  78% ] 0919/1000 VUs  2m20.3s/3m00.0s
-time="2026-05-12T20:08:58+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:58+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:58+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:58+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m17.6s), 0943/1000 VUs, 2638 complete and 0 interrupted iterations
+default   [  80% ] 0943/1000 VUs  2m23.2s/3m00.0s
 
-running (2m19.0s), 0927/1000 VUs, 1024 complete and 0 interrupted iterations
-default   [  78% ] 0927/1000 VUs  2m21.3s/3m00.0s
-time="2026-05-12T20:08:59+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:59+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:59+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:59+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:59+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:59+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:08:59+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m18.6s), 0951/1000 VUs, 2647 complete and 0 interrupted iterations
+default   [  80% ] 0951/1000 VUs  2m24.2s/3m00.0s
 
-running (2m20.0s), 0935/1000 VUs, 1036 complete and 0 interrupted iterations
-default   [  79% ] 0935/1000 VUs  2m22.3s/3m00.0s
-time="2026-05-12T20:09:00+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:00+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:00+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:00+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:00+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:00+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:00+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:00+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:00+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m19.7s), 0960/1000 VUs, 2650 complete and 0 interrupted iterations
+default   [  81% ] 0960/1000 VUs  2m25.2s/3m00.0s
 
-running (2m21.0s), 0944/1000 VUs, 1049 complete and 0 interrupted iterations
-default   [  80% ] 0944/1000 VUs  2m23.3s/3m00.0s
-time="2026-05-12T20:09:01+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:01+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:01+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:01+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:01+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m20.6s), 0968/1000 VUs, 2657 complete and 0 interrupted iterations
+default   [  81% ] 0968/1000 VUs  2m26.2s/3m00.0s
 
-running (2m22.0s), 0952/1000 VUs, 1056 complete and 0 interrupted iterations
-default   [  80% ] 0952/1000 VUs  2m24.3s/3m00.0s
-time="2026-05-12T20:09:02+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:02+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:02+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:02+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:02+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:02+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:02+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m21.7s), 0976/1000 VUs, 2674 complete and 0 interrupted iterations
+default   [  82% ] 0976/1000 VUs  2m27.2s/3m00.0s
 
-running (2m23.0s), 0960/1000 VUs, 1067 complete and 0 interrupted iterations
-default   [  81% ] 0960/1000 VUs  2m25.3s/3m00.0s
-time="2026-05-12T20:09:03+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:03+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:03+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:03+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:04+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
+running (2m22.6s), 0985/1000 VUs, 2692 complete and 0 interrupted iterations
+default   [  82% ] 0985/1000 VUs  2m28.2s/3m00.0s
 
-running (2m24.0s), 0969/1000 VUs, 1073 complete and 0 interrupted iterations
-default   [  81% ] 0969/1000 VUs  2m26.3s/3m00.0s
-time="2026-05-12T20:09:04+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:04+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:04+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:04+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m25.0s), 0977/1000 VUs, 1080 complete and 0 interrupted iterations
-default   [  82% ] 0977/1000 VUs  2m27.3s/3m00.0s
-time="2026-05-12T20:09:05+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:05+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:05+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m26.0s), 0985/1000 VUs, 1089 complete and 0 interrupted iterations
-default   [  82% ] 0985/1000 VUs  2m28.3s/3m00.0s
-time="2026-05-12T20:09:06+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:06+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:06+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:06+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:07+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m27.0s), 0994/1000 VUs, 1095 complete and 0 interrupted iterations
-default   [  83% ] 0994/1000 VUs  2m29.3s/3m00.0s
-time="2026-05-12T20:09:07+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:07+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:07+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:07+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:07+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:07+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:07+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:07+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m28.0s), 1000/1000 VUs, 1103 complete and 0 interrupted iterations
-default   [  83% ] 1000/1000 VUs  2m30.3s/3m00.0s
-time="2026-05-12T20:09:08+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:08+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:08+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:08+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:08+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:08+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:08+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:08+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m29.0s), 1000/1000 VUs, 1115 complete and 0 interrupted iterations
-default   [  84% ] 1000/1000 VUs  2m31.3s/3m00.0s
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:09+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m30.0s), 1000/1000 VUs, 1123 complete and 0 interrupted iterations
-default   [  85% ] 1000/1000 VUs  2m32.3s/3m00.0s
-time="2026-05-12T20:09:10+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:10+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:10+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:10+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:10+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:10+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:11+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m31.0s), 1000/1000 VUs, 1130 complete and 0 interrupted iterations
-default   [  85% ] 1000/1000 VUs  2m33.3s/3m00.0s
-time="2026-05-12T20:09:11+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:11+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:11+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:11+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:11+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:11+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:11+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m32.0s), 1000/1000 VUs, 1137 complete and 0 interrupted iterations
-default   [  86% ] 1000/1000 VUs  2m34.3s/3m00.0s
-time="2026-05-12T20:09:12+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:12+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:12+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:12+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:12+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:12+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m33.0s), 1000/1000 VUs, 1146 complete and 0 interrupted iterations
-default   [  86% ] 1000/1000 VUs  2m35.3s/3m00.0s
-time="2026-05-12T20:09:13+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:13+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:12+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:12+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:12+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m32.8s), 1000/1000 VUs, 1156 complete and 0 interrupted iterations
-default   [  87% ] 1000/1000 VUs  2m36.3s/3m00.0s
-time="2026-05-12T20:09:13+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:13+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:13+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:13+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m33.8s), 1000/1000 VUs, 1164 complete and 0 interrupted iterations
-default   [  87% ] 1000/1000 VUs  2m37.3s/3m00.0s
-time="2026-05-12T20:09:14+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:14+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:14+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:14+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m34.8s), 1000/1000 VUs, 1170 complete and 0 interrupted iterations
-default   [  88% ] 1000/1000 VUs  2m38.3s/3m00.0s
-time="2026-05-12T20:09:14+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:15+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:15+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:15+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:15+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m35.8s), 1000/1000 VUs, 1179 complete and 0 interrupted iterations
-default   [  88% ] 1000/1000 VUs  2m39.3s/3m00.0s
-time="2026-05-12T20:09:15+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:15+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m36.8s), 1000/1000 VUs, 1205 complete and 0 interrupted iterations
-default   [  89% ] 1000/1000 VUs  2m40.3s/3m00.0s
-time="2026-05-12T20:09:16+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m37.8s), 1000/1000 VUs, 1209 complete and 0 interrupted iterations
-default   [  90% ] 1000/1000 VUs  2m41.3s/3m00.0s
-
-running (2m38.8s), 1000/1000 VUs, 1212 complete and 0 interrupted iterations
-default   [  90% ] 1000/1000 VUs  2m42.3s/3m00.0s
-
-running (2m39.8s), 0998/1000 VUs, 1222 complete and 0 interrupted iterations
-default   [  91% ] 0998/1000 VUs  2m43.3s/3m00.0s
-
-running (2m40.8s), 0991/1000 VUs, 1248 complete and 0 interrupted iterations
-default   [  91% ] 0991/1000 VUs  2m44.3s/3m00.0s
-time="2026-05-12T20:09:21+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:21+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m41.8s), 0982/1000 VUs, 1271 complete and 0 interrupted iterations
-default   [  92% ] 0982/1000 VUs  2m45.3s/3m00.0s
-time="2026-05-12T20:09:22+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:22+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:22+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:22+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (2m42.8s), 0977/1000 VUs, 1287 complete and 0 interrupted iterations
-default   [  92% ] 0977/1000 VUs  2m46.3s/3m00.0s
-time="2026-05-12T20:09:22+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m43.8s), 0963/1000 VUs, 1318 complete and 0 interrupted iterations
-default   [  93% ] 0963/1000 VUs  2m47.3s/3m00.0s
-time="2026-05-12T20:09:23+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:24+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:24+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:24+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:24+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:24+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:24+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m44.8s), 0957/1000 VUs, 1334 complete and 0 interrupted iterations
-default   [  93% ] 0957/1000 VUs  2m48.3s/3m00.0s
-time="2026-05-12T20:09:24+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:24+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m45.8s), 0950/1000 VUs, 1352 complete and 0 interrupted iterations
-default   [  94% ] 0950/1000 VUs  2m49.3s/3m00.0s
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:25+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m46.8s), 0935/1000 VUs, 1375 complete and 0 interrupted iterations
-default   [  95% ] 0935/1000 VUs  2m50.3s/3m00.0s
-time="2026-05-12T20:09:26+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=error msg="TypeError: Cannot read property 'user_id' of undefined\n\tat default (file:///mnt/c/Users/maria/Microservices-auth/loadtest/loadtest.js:74:49(106))\n" executor=ramping-vus scenario=default source=stacktrace
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (2m47.8s), 0927/1000 VUs, 1390 complete and 0 interrupted iterations
-default   [  95% ] 0927/1000 VUs  2m51.3s/3m00.0s
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:27+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:28+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:28+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:28+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:28+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:28+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:28+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (2m48.8s), 0909/1000 VUs, 1421 complete and 0 interrupted iterations
-default   [  96% ] 0909/1000 VUs  2m52.3s/3m00.0s
-time="2026-05-12T20:09:28+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m49.8s), 0885/1000 VUs, 1457 complete and 0 interrupted iterations
-default   [  96% ] 0885/1000 VUs  2m53.3s/3m00.0s
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:29+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:30+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:30+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:30+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:30+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:30+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:30+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:30+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:30+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m50.8s), 0876/1000 VUs, 1469 complete and 0 interrupted iterations
-default   [  97% ] 0876/1000 VUs  2m54.3s/3m00.0s
-time="2026-05-12T20:09:30+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (2m51.8s), 0862/1000 VUs, 1485 complete and 0 interrupted iterations
-default   [  97% ] 0862/1000 VUs  2m55.3s/3m00.0s
-time="2026-05-12T20:09:31+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m52.8s), 0851/1000 VUs, 1498 complete and 0 interrupted iterations
-default   [  98% ] 0851/1000 VUs  2m56.3s/3m00.0s
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:32+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:33+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:33+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:33+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:33+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:33+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:33+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:33+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:33+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m53.8s), 0841/1000 VUs, 1510 complete and 0 interrupted iterations
-default   [  98% ] 0841/1000 VUs  2m57.3s/3m00.0s
-time="2026-05-12T20:09:33+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:34+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:34+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:34+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:34+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:34+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:34+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:34+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m54.8s), 0832/1000 VUs, 1520 complete and 0 interrupted iterations
-default   [  99% ] 0832/1000 VUs  2m58.3s/3m00.0s
-time="2026-05-12T20:09:34+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m55.8s), 0813/1000 VUs, 1539 complete and 0 interrupted iterations
-default   [ 100% ] 0813/1000 VUs  2m59.3s/3m00.0s
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:35+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m56.8s), 0780/1000 VUs, 1563 complete and 9 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:36+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m57.8s), 0730/1000 VUs, 1580 complete and 42 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:37+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m58.8s), 0666/1000 VUs, 1612 complete and 74 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:38+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (2m59.8s), 0610/1000 VUs, 1635 complete and 107 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:39+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m00.8s), 0563/1000 VUs, 1651 complete and 138 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:40+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:41+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:41+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:41+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:41+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:41+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m01.8s), 0520/1000 VUs, 1663 complete and 169 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:41+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:41+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:42+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:42+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:42+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:42+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (3m02.8s), 0483/1000 VUs, 1675 complete and 194 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:43+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (3m03.8s), 0468/1000 VUs, 1676 complete and 208 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:43+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (3m03.6s), 0458/1000 VUs, 1677 complete and 217 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:43+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (3m04.6s), 0443/1000 VUs, 1680 complete and 229 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:45+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m05.6s), 0426/1000 VUs, 1685 complete and 241 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:46+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:46+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m06.6s), 0419/1000 VUs, 1688 complete and 245 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:46+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m07.6s), 0413/1000 VUs, 1689 complete and 250 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:48+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:48+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:48+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:48+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (3m08.6s), 0389/1000 VUs, 1693 complete and 270 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:48+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m09.6s), 0363/1000 VUs, 1699 complete and 290 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:50+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:50+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-
-running (3m10.6s), 0338/1000 VUs, 1705 complete and 309 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:51+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m11.6s), 0312/1000 VUs, 1708 complete and 332 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:52+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:52+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m12.6s), 0287/1000 VUs, 1712 complete and 353 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:52+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:52+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:52+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:53+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:53+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m13.6s), 0270/1000 VUs, 1719 complete and 363 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:53+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:53+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:53+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:53+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:53+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:54+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/register\": request timeout"
-time="2026-05-12T20:09:54+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:54+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m14.6s), 0245/1000 VUs, 1727 complete and 380 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-
-running (3m15.6s), 0222/1000 VUs, 1728 complete and 402 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:55+03:00" level=error msg="TypeError: Cannot read property 'user_id' of undefined\n\tat default (file:///mnt/c/Users/maria/Microservices-auth/loadtest/loadtest.js:74:49(106))\n" executor=ramping-vus scenario=default source=stacktrace
-time="2026-05-12T20:09:56+03:00" level=error msg="TypeError: Cannot read property 'user_id' of undefined\n\tat default (file:///mnt/c/Users/maria/Microservices-auth/loadtest/loadtest.js:74:49(106))\n" executor=ramping-vus scenario=default source=stacktrace
-time="2026-05-12T20:09:56+03:00" level=error msg="TypeError: Cannot read property 'user_id' of undefined\n\tat default (file:///mnt/c/Users/maria/Microservices-auth/loadtest/loadtest.js:74:49(106))\n" executor=ramping-vus scenario=default source=stacktrace
-
-running (3m16.6s), 0199/1000 VUs, 1732 complete and 421 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:56+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m17.6s), 0172/1000 VUs, 1737 complete and 443 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:57+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:58+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:09:58+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m18.6s), 0146/1000 VUs, 1743 complete and 463 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:09:59+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m19.6s), 0126/1000 VUs, 1744 complete and 482 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-
-running (3m20.6s), 0106/1000 VUs, 1745 complete and 501 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-
-running (3m21.6s), 0083/1000 VUs, 1745 complete and 524 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-
-running (3m22.6s), 0064/1000 VUs, 1745 complete and 543 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-time="2026-05-12T20:10:02+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:10:03+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-time="2026-05-12T20:10:03+03:00" level=warning msg="Request Failed" error="Post \"http://ad86e4d0276f649f99b9001bd47d7fb2-1537917877.eu-west-1.elb.amazonaws.com/login\": request timeout"
-
-running (3m23.6s), 0042/1000 VUs, 1749 complete and 561 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
-
-running (3m24.6s), 0016/1000 VUs, 1749 complete and 587 interrupted iterations
-default ↓ [ 100% ] 0792/1000 VUs  3m0s
+running (2m23.7s), 0993/1000 VUs, 2702 complete and 0 interrupted iterations
+default   [  83% ] 0993/1000 VUs  2m29.2s/3m00.0s
+
+running (2m24.7s), 1000/1000 VUs, 2713 complete and 0 interrupted iterations
+default   [  83% ] 1000/1000 VUs  2m30.2s/3m00.0s
+
+running (2m25.6s), 1000/1000 VUs, 2733 complete and 0 interrupted iterations
+default   [  84% ] 1000/1000 VUs  2m31.2s/3m00.0s
+
+running (2m26.6s), 1000/1000 VUs, 2752 complete and 0 interrupted iterations
+default   [  85% ] 1000/1000 VUs  2m32.2s/3m00.0s
+
+running (2m27.7s), 1000/1000 VUs, 2766 complete and 0 interrupted iterations
+default   [  85% ] 1000/1000 VUs  2m33.2s/3m00.0s
+
+running (2m28.7s), 0999/1000 VUs, 2801 complete and 0 interrupted iterations
+default   [  86% ] 0999/1000 VUs  2m34.2s/3m00.0s
+
+running (2m29.6s), 0997/1000 VUs, 2838 complete and 0 interrupted iterations
+default   [  86% ] 0997/1000 VUs  2m35.2s/3m00.0s
+
+running (2m30.6s), 0994/1000 VUs, 2850 complete and 0 interrupted iterations
+default   [  87% ] 0994/1000 VUs  2m36.2s/3m00.0s
+
+running (2m31.6s), 0993/1000 VUs, 2856 complete and 0 interrupted iterations
+default   [  87% ] 0993/1000 VUs  2m37.2s/3m00.0s
+
+running (2m32.6s), 0986/1000 VUs, 2873 complete and 0 interrupted iterations
+default   [  88% ] 0986/1000 VUs  2m38.2s/3m00.0s
+
+running (2m33.7s), 0983/1000 VUs, 2884 complete and 0 interrupted iterations
+default   [  88% ] 0983/1000 VUs  2m39.2s/3m00.0s
+
+running (2m34.6s), 0979/1000 VUs, 2899 complete and 0 interrupted iterations
+default   [  89% ] 0979/1000 VUs  2m40.2s/3m00.0s
+
+running (2m35.6s), 0967/1000 VUs, 2921 complete and 0 interrupted iterations
+default   [  90% ] 0967/1000 VUs  2m41.2s/3m00.0s
+
+running (2m35.3s), 0959/1000 VUs, 2949 complete and 0 interrupted iterations
+default   [  90% ] 0959/1000 VUs  2m42.2s/3m00.0s
+
+running (2m36.3s), 0956/1000 VUs, 2967 complete and 0 interrupted iterations
+default   [  91% ] 0956/1000 VUs  2m43.2s/3m00.0s
+
+running (2m37.3s), 0953/1000 VUs, 2972 complete and 0 interrupted iterations
+default   [  91% ] 0953/1000 VUs  2m44.2s/3m00.0s
+
+running (2m38.3s), 0950/1000 VUs, 2980 complete and 0 interrupted iterations
+default   [  92% ] 0950/1000 VUs  2m45.2s/3m00.0s
+
+running (2m39.3s), 0948/1000 VUs, 2985 complete and 0 interrupted iterations
+default   [  92% ] 0948/1000 VUs  2m46.2s/3m00.0s
+
+running (2m40.3s), 0931/1000 VUs, 3019 complete and 0 interrupted iterations
+default   [  93% ] 0931/1000 VUs  2m47.2s/3m00.0s
+
+running (2m41.3s), 0891/1000 VUs, 3080 complete and 0 interrupted iterations
+default   [  93% ] 0891/1000 VUs  2m48.2s/3m00.0s
+
+running (2m42.3s), 0867/1000 VUs, 3121 complete and 0 interrupted iterations
+default   [  94% ] 0867/1000 VUs  2m49.2s/3m00.0s
+
+running (2m43.3s), 0856/1000 VUs, 3137 complete and 0 interrupted iterations
+default   [  95% ] 0856/1000 VUs  2m50.2s/3m00.0s
+
+running (2m44.3s), 0854/1000 VUs, 3139 complete and 0 interrupted iterations
+default   [  95% ] 0854/1000 VUs  2m51.2s/3m00.0s
+
+running (2m45.3s), 0851/1000 VUs, 3144 complete and 0 interrupted iterations
+default   [  96% ] 0851/1000 VUs  2m52.2s/3m00.0s
+
+running (2m46.3s), 0844/1000 VUs, 3153 complete and 0 interrupted iterations
+default   [  96% ] 0844/1000 VUs  2m53.2s/3m00.0s
+
+running (2m47.3s), 0824/1000 VUs, 3174 complete and 0 interrupted iterations
+default   [  97% ] 0824/1000 VUs  2m54.2s/3m00.0s
+
+running (2m48.3s), 0817/1000 VUs, 3181 complete and 0 interrupted iterations
+default   [  97% ] 0817/1000 VUs  2m55.2s/3m00.0s
+
+running (2m49.3s), 0812/1000 VUs, 3188 complete and 0 interrupted iterations
+default   [  98% ] 0812/1000 VUs  2m56.2s/3m00.0s
+
+running (2m50.3s), 0791/1000 VUs, 3211 complete and 0 interrupted iterations
+default   [  98% ] 0791/1000 VUs  2m57.2s/3m00.0s
+
+running (2m51.3s), 0767/1000 VUs, 3236 complete and 0 interrupted iterations
+default   [  99% ] 0767/1000 VUs  2m58.2s/3m00.0s
+
+running (2m52.3s), 0730/1000 VUs, 3274 complete and 0 interrupted iterations
+default   [ 100% ] 0730/1000 VUs  2m59.2s/3m00.0s
+
+running (2m53.3s), 0682/1000 VUs, 3318 complete and 5 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (2m54.3s), 0603/1000 VUs, 3375 complete and 27 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (2m55.3s), 0525/1000 VUs, 3435 complete and 45 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (2m56.3s), 0464/1000 VUs, 3487 complete and 54 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (2m57.3s), 0422/1000 VUs, 3522 complete and 61 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (2m58.3s), 0372/1000 VUs, 3567 complete and 66 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (2m59.3s), 0312/1000 VUs, 3619 complete and 74 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m00.3s), 0261/1000 VUs, 3664 complete and 80 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m01.3s), 0219/1000 VUs, 3699 complete and 87 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m02.2s), 0185/1000 VUs, 3728 complete and 92 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m02.3s), 0183/1000 VUs, 3730 complete and 92 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m03.3s), 0146/1000 VUs, 3760 complete and 99 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m04.3s), 0107/1000 VUs, 3792 complete and 106 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m05.3s), 0074/1000 VUs, 3822 complete and 109 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m06.3s), 0034/1000 VUs, 3859 complete and 112 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m05.9s), 0008/1000 VUs, 3885 complete and 112 interrupted iterations
+default ↓ [ 100% ] 0696/1000 VUs  3m0s
+
+running (3m06.4s), 0000/1000 VUs, 3893 complete and 112 interrupted iterations
+default ✓ [ 100% ] 0000/1000 VUs  3m0s
+
+running (3m06.4s), 0000/1000 VUs, 3893 complete and 112 interrupted iterations
+default ✓ [ 100% ] 0000/1000 VUs  3m0s
 
 
   █ TOTAL RESULTS 
 
-    checks_total.......: 4122   20.077011/s
-    checks_succeeded...: 69.45% 2863 out of 4122
-    checks_failed......: 30.54% 1259 out of 4122
+    checks_total.......: 10321  55.358235/s
+    checks_succeeded...: 95.46% 9853 out of 10321
+    checks_failed......: 4.53%  468 out of 10321
 
-    ✗ register 201
-      ↳  91% — ✓ 564 / ✗ 52
-    ✗ login 200
-      ↳  77% — ✓ 1374 / ✗ 394
+    ✓ login 200
     ✓ validate 200
-    ✗ create post 201
-      ↳  62% — ✓ 238 / ✗ 143
+    ✓ register 201
     ✗ get feed 200
-      ↳  29% — ✓ 275 / ✗ 670
+      ↳  88% — ✓ 2410 / ✗ 323
+    ✗ create post 201
+      ↳  87% — ✓ 1047 / ✗ 145
 
     HTTP
-    http_req_duration..............: avg=18.14s min=217.23µs med=5.45s  max=58.81s p(90)=57.48s p(95)=57.58s
-      { expected_response:true }...: avg=16.34s min=217.23µs med=8.51s  max=58.63s p(90)=46.73s p(95)=52.72s
-    http_req_failed................: 30.71% 1269 out of 4132
-    http_reqs......................: 4132   20.125718/s
+    http_req_duration..............: avg=7.77s  min=78.97µs med=3.22s  max=47.27s p(90)=23.47s p(95)=28.11s
+      { expected_response:true }...: avg=7.92s  min=78.97µs med=3.08s  max=47.27s p(90)=23.91s p(95)=28.37s
+    http_req_failed................: 4.53%  468 out of 10331
+    http_reqs......................: 10331  55.411872/s
 
     EXECUTION
-    iteration_duration.............: avg=42.26s min=1.35s    med=42.61s max=1m57s  p(90)=1m12s  p(95)=1m28s 
-    iterations.....................: 1749   8.518848/s
-    vus............................: 16     min=0            max=1000
+    iteration_duration.............: avg=23.45s min=1.24s   med=21.33s max=1m13s  p(90)=46.37s p(95)=55.03s
+    iterations.....................: 3893   20.880691/s
+    vus............................: 8      min=0            max=1000
     vus_max........................: 1000   min=1000         max=1000
 
     NETWORK
-    data_received..................: 917 kB 4.5 kB/s
-    data_sent......................: 1.4 MB 6.7 kB/s
+    data_received..................: 2.8 MB 15 kB/s
+    data_sent......................: 3.3 MB 18 kB/s
 
 
 
 
-running (3m25.3s), 0000/1000 VUs, 1749 complete and 603 interrupted iterations
-default ✓ [ 100% ] 0001/1000 VUs  3m0s
+running (3m06.4s), 0000/1000 VUs, 3893 complete and 112 interrupted iterations
+default ✓ [ 100% ] 0000/1000 VUs  3m0s

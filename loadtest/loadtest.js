@@ -14,7 +14,7 @@ const FEED_URL = 'http://a7fda7a9292754736b409e9b5e427af4-42647530.eu-west-1.elb
 //   ],
 // };
 
-// //  500 user
+// 500 users
 // export const options = {
 //   stages: [
 //     { duration: '30s', target: 100 },
@@ -23,7 +23,7 @@ const FEED_URL = 'http://a7fda7a9292754736b409e9b5e427af4-42647530.eu-west-1.elb
 //   ],
 // };
 
-// 1000 users 
+// 1000 users
 export const options = {
   stages: [
     { duration: '30s', target: 100 },
@@ -33,17 +33,28 @@ export const options = {
   ],
 };
 
+// export const options = {
+//   stages: [
+//     { duration: '30s', target: 500 },
+//     { duration: '30s', target: 1000 },
+//     { duration: '30s', target: 1500 },
+//     { duration: '30s', target: 2000 },
+//     { duration: '1m', target: 2500 },
+//     { duration: '30s', target: 0 },
+//   ],
+// };
 
 export function setup() {
   const users = [];
   for (let i = 0; i < 10; i++) {
-    const email = `preload_${i}@test.com`;
+    const email = `preload_${i}_${Date.now()}@test.com`;
     const password = '123456';
-    http.post(`${AUTH_URL}/register`,
+    const reg = http.post(`${AUTH_URL}/register`,
       JSON.stringify({ email, password }),
       { headers: { 'Content-Type': 'application/json' } }
     );
-    users.push({ email, password });
+    const userId = JSON.parse(reg.body).user_id;
+    users.push({ email, password, userId });
   }
   return users;
 }
@@ -110,7 +121,8 @@ export default function (users) {
 
     sleep(1);
 
-    const feedRes = http.get(`${FEED_URL}/feed/1`, authHeaders);
+    // Fixed: use the actual user's ID instead of hardcoded 1
+    const feedRes = http.get(`${FEED_URL}/feed/${user.userId}`, authHeaders);
     check(feedRes, { 'get feed 200': (r) => r.status === 200 });
 
   } else {
