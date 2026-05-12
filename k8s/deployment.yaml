@@ -54,6 +54,7 @@ spec:
                   key: JWT_SECRET
             - name: PORT
               value: "8080"
+
         - name: pgbouncer
           image: edoburu/pgbouncer:latest
           ports:
@@ -87,3 +88,5 @@ spec:
               value: "1000"
             - name: DEFAULT_POOL_SIZE
               value: "20"
+            - name: AUTH_TYPE
+              value: "scram-sha-256"
