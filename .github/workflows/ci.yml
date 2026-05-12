@@ -1,6 +1,5 @@
 name: CI/CD
 
-# triggers basically, when we push to main
 on:
   push:
     branches: [main]
@@ -38,6 +37,11 @@ jobs:
       - name: Update kubeconfig
         run: |
           aws eks update-kubeconfig --region ${{ secrets.AWS_REGION }} --name capstone-cluster
+
+      - name: Apply Kubernetes manifests
+        run: |
+          kubectl apply -f k8s/deployment.yaml
+          kubectl apply -f k8s/service.yaml
 
       - name: Deploy to EKS
         env:
